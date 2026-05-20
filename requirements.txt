@@ -1,0 +1,12 @@
+# VulnScan requirements
+# All modules use Python standard library only — no pip install needed
+# Optional: install these for enhanced functionality
+
+# Uncomment for richer SSH credential checks:
+# paramiko>=3.0.0
+
+# Uncomment for enhanced HTTP features:
+# requests>=2.31.0
+
+# Uncomment for colored output on Windows:
+# colorama>=0.4.6
